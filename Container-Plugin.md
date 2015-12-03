@@ -1,4 +1,4 @@
-The SpringRoll Container support dynamic plugins which can be used to add functionality to the base Container. This plugin is a simple object, which contains a handful of override-able methods, `setup`, `teardown`, `open`, `opened`, `close`. These methods can be created 
+The SpringRoll Container support dynamic plugins which can be used to add functionality to the base Container. This plugin is a simple object, which contains a handful of override-able methods, `setup`, `teardown`, `open`, `opened`, `close`, `closed`. These methods can be created 
 
 ```js
 (function()
@@ -23,7 +23,12 @@ The SpringRoll Container support dynamic plugins which can be used to add functi
 	{
 	};
 
-	// When an app closes	
+	// When an app begins closing	
+	plugin.close = function()
+	{
+	};
+
+	// When an app fully closed	
 	plugin.close = function()
 	{
 	};
