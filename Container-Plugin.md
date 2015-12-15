@@ -29,7 +29,7 @@ The SpringRoll Container support dynamic plugins which can be used to add functi
 	};
 
 	// When an app fully closed	
-	plugin.close = function()
+	plugin.closed = function()
 	{
 	};
 
